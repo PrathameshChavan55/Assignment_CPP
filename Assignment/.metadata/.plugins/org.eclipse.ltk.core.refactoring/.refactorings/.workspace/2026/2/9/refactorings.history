@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;GradeCalculator/Main/TypeSize.c&apos;" deleteContents="false" description="Delete resource &apos;GradeCalculator/Main/TypeSize.c&apos;" element1="/GradeCalculator/Main/TypeSize.c" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1772075247555"/>
+</session>

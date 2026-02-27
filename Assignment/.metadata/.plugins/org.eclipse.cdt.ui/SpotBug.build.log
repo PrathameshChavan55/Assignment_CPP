@@ -1,0 +1,7 @@
+16:49:08 **** Incremental Build of configuration Debug for project SpotBug ****
+Info: Internal Builder is used for build
+g++ -O0 -g3 -Wall -c -fmessage-length=0 -o "src\\SpotBug.o" "..\\src\\SpotBug.cpp" 
+g++ -o SpotBug.exe "src\\SpotBug.o" 
+
+16:49:10 Build Finished. 0 errors, 0 warnings. (took 2s.344ms)
+

@@ -1,0 +1,16 @@
+19:24:47 **** Rebuild of configuration Debug for project AbsoluteClamp ****
+Info: Internal Builder is used for build
+g++ -O0 -g3 -Wall -c -fmessage-length=0 -o "src\\AbsoluteClamp.o" "..\\src\\AbsoluteClamp.cpp" 
+g++ -o AbsoluteClamp.exe "src\\AbsoluteClamp.o" 
+19:25:34 **** Incremental Build of configuration Debug for project AbsoluteClamp ****
+Info: Internal Builder is used for build
+g++ -O0 -g3 -Wall -c -fmessage-length=0 -o "src\\AbsoluteClamp.o" "..\\src\\AbsoluteClamp.cpp" 
+g++ -o AbsoluteClamp.exe "src\\AbsoluteClamp.o" 
+19:29:44 **** Incremental Build of configuration Debug for project AbsoluteClamp ****
+Info: Internal Builder is used for build
+g++ -O0 -g3 -Wall -c -fmessage-length=0 -o "src\\AbsoluteClamp.o" "..\\src\\AbsoluteClamp.cpp" 
+g++ -o AbsoluteClamp.exe "src\\AbsoluteClamp.o" 
+19:45:39 **** Incremental Build of configuration Debug for project AbsoluteClamp ****
+Info: Internal Builder is used for build
+g++ -O0 -g3 -Wall -c -fmessage-length=0 -o "src\\AbsoluteClamp.o" "..\\src\\AbsoluteClamp.cpp" 
+g++ -o AbsoluteClamp.exe "src\\AbsoluteClamp.o" 

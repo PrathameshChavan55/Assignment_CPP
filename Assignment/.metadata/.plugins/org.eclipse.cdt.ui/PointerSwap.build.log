@@ -1,0 +1,7 @@
+17:06:10 **** Incremental Build of configuration Debug for project PointerSwap ****
+Info: Internal Builder is used for build
+g++ -O0 -g3 -Wall -c -fmessage-length=0 -o "src\\PointerSwap.o" "..\\src\\PointerSwap.cpp" 
+g++ -o PointerSwap.exe "src\\PointerSwap.o" 
+
+17:06:12 Build Finished. 0 errors, 0 warnings. (took 2s.443ms)
+

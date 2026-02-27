@@ -1,0 +1,7 @@
+09:32:44 **** Incremental Build of configuration Debug for project GradeCalculator ****
+Info: Internal Builder is used for build
+gcc -O0 -g3 -Wall -c -fmessage-length=0 -o "Main\\GradeCalculator.o" "..\\Main\\GradeCalculator.c" 
+gcc -o GradeCalculator.exe "Main\\GradeCalculator.o" 
+
+09:32:45 Build Finished. 0 errors, 0 warnings. (took 903ms)
+

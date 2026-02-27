@@ -1,0 +1,14 @@
+/*
+ * TypeSize.c
+ *
+ *  Created on: 26-Feb-2026
+ *      Author: Victory
+ */
+
+
+#include<stdio.h>
+
+int main(){
+	printf("Enter a Number");
+	return 0;
+}

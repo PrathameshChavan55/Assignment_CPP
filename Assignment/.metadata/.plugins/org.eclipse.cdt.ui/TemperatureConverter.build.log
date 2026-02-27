@@ -1,0 +1,7 @@
+22:17:17 **** Incremental Build of configuration Debug for project TemperatureConverter ****
+Info: Internal Builder is used for build
+gcc -O0 -g3 -Wall -c -fmessage-length=0 -o "src\\TemperatureConverter.o" "..\\src\\TemperatureConverter.c" 
+gcc -o TemperatureConverter.exe "src\\TemperatureConverter.o" 
+
+22:17:18 Build Finished. 0 errors, 0 warnings. (took 569ms)
+
